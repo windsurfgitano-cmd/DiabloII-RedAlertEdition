@@ -1,0 +1,8 @@
+# Archivos originales de Blizzard y EA/Westwood: cada persona los extrae de sus propios juegos (extraer.py)
+d2/
+ra2/
+# lo que generan las herramientas
+mod/
+__pycache__/
+*.pyc
+*.log
